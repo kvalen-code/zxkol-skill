@@ -10,6 +10,7 @@
   <img alt="MCP 2.1" src="https://img.shields.io/badge/MCP-2.1_Streamable_HTTP-7c3aed">
   <img alt="Platforms" src="https://img.shields.io/badge/platforms-34-09C160">
   <img alt="Endpoints" src="https://img.shields.io/badge/endpoints-286%2B-2563eb">
+  <a href="https://glama.ai/mcp/servers/kvalen-code/zxkol-skill"><img alt="kvalen-code/zxkol-skill MCP server" src="https://glama.ai/mcp/servers/kvalen-code/zxkol-skill/badges/score.svg"></a>
 </p>
 
 <p align="center">
