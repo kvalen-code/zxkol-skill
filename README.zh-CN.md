@@ -4,6 +4,18 @@
 
 > 一句话直连全球 **34 大平台 · 286+ 标准化数据接口**。在 Claude Code、Codex、Cursor、OpenClaw 或任意 MCP 2.0 客户端中直接查询达人商业报价、爆款笔记视频、实时热榜、评论舆情、电商选品与广告投流情报。
 
+## 🚀 30 秒接入
+
+| 方式 | 怎么接 |
+| :--- | :--- |
+| **远程 MCP**（Streamable HTTP） | `https://zxkol.com/api/mcp`，请求头 `Authorization: Bearer zxk_live_...` |
+| **本地一行安装**（npm） | `npx -y @zxkol/mcp` |
+| **Claude Code** | `claude mcp add zxkol -e ZXKOL_API_KEY=你的Key -- npx -y @zxkol/mcp` |
+
+- **免 Key 先体验：** `find`、`describe`、`read_more` 不需要 Key，可以先看有哪些接口和实时单价。
+- **价格：** 按次付费、无订阅：9.9 元 50 次 / 39 元 250 次 / 99 元 750 次；注册送 3 次，调用失败不扣费。
+- **获取 Key：** 注册 [zxkol.com](https://zxkol.com) → 工作台 → API Keys → 创建 `zxk_live_...`。
+
 <p align="center">
   <a href="https://github.com/kvalen-code/zxkol-skill/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/kvalen-code/zxkol-skill?style=social"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
