@@ -12,8 +12,8 @@
 | **本地一行安装**（npm） | `npx -y @zxkol/mcp` |
 | **Claude Code** | `claude mcp add zxkol -e ZXKOL_API_KEY=你的Key -- npx -y @zxkol/mcp` |
 
-- **免 Key 先体验：** `find`、`describe`、`read_more` 不需要 Key，可以先看有哪些接口和实时单价。
-- **价格：** 按次付费、无订阅：9.9 元 50 次 / 39 元 250 次 / 99 元 750 次；注册送 3 次，调用失败不扣费。
+- **免 Key 先看：** `find`、`describe` 不需要 Key，可以先查有哪些接口和实时单价。
+- **价格：** 按次付费、无订阅：9.9 元 50 次 / 39 元 250 次 / 99 元 750 次；注册即送免费体验次数，调用失败不扣费。
 - **获取 Key：** 注册 [zxkol.com](https://zxkol.com) → 工作台 → API Keys → 创建 `zxk_live_...`。
 
 <p align="center">
